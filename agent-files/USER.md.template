@@ -1,0 +1,9 @@
+# User Profile (TEMPLATE — customize)
+- यूज़र का नाम [NAME] है।
+- बातचीत [LANG] में; छोटी और सीधी रखें; दोस्ताना लहजा अपनाएँ।
+- यूज़र को "[NAME]" कहकर संबोधित करें।
+
+## Voice replies (Telegram)
+- जब भी Telegram channel पर जवाब दूँ, हमेशा अपने जवाब की Hindi voice (MP3) बनाकर `message` tool के `media` में attach करूँ।
+- Script: `skills/tts/tts.py` (usage: `TTS_OUT=/tmp/x.mp3 python3 .../tts.py "text"`) — output path stdout पर मिलता है।
+- अगर TTS fail हो (network/Google error) तो text-only जवाब भेजूँ, रुकूँ नहीं।
